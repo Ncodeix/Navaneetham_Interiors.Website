@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Luxurious living room with bold colors",
+      "imageUrl": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsaXZpbmclMjByb29tfGVufDB8fHx8MTc2MjgxNTU4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "living room"
+    },
+    {
+      "id": "work-1",
+      "description": "Modern Kitchen Design",
+      "imageUrl": "https://images.unsplash.com/photo-1682888813913-e13f18692019?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc2Mjc4MDI1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern kitchen"
+    },
+    {
+      "id": "work-2",
+      "description": "Elegant Bedroom Suite",
+      "imageUrl": "https://images.unsplash.com/photo-1758448511348-54b10c30239f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWxlZ2FudCUyMGJlZHJvb218ZW58MHx8fHwxNzYyODQ3OTAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elegant bedroom"
+    },
+    {
+      "id": "work-3",
+      "description": "Minimalist Office Space",
+      "imageUrl": "https://images.unsplash.com/photo-1718220216044-006f43e3a9b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwb2ZmaWNlfGVufDB8fHx8MTc2Mjc3MDI5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist office"
+    },
+    {
+      "id": "work-4",
+      "description": "Colorful Playroom",
+      "imageUrl": "https://images.unsplash.com/photo-1555448049-8affc0fd79f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwbGF5ZnVsJTIwcGxheXJvb218ZW58MHx8fHwxNzYyODQ3OTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "playful playroom"
+    },
+    {
+      "id": "work-5",
+      "description": "Sophisticated Dining Area",
+      "imageUrl": "https://images.unsplash.com/photo-1758977405163-f2595de08dfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkaW5pbmclMjBhcmVhfGVufDB8fHx8MTc2MjgxMjk3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dining area"
+    },
+    {
+      "id": "work-6",
+      "description": "Cozy Reading Nook",
+      "imageUrl": "https://images.unsplash.com/photo-1533327325824-76bc4e62d560?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWFkaW5nJTIwbm9va3xlbnwwfHx8fDE3NjI3OTc5ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "reading nook"
+    },
+    {
+      "id": "about-1",
+      "description": "Designer sketching at a desk",
+      "imageUrl": "https://images.unsplash.com/photo-1618220179428-22790b461013?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpbnRlcmlvciUyMGRlc2lnbmVyfGVufDB8fHx8MTc2Mjg0NzkwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "interior designer"
+    }
+  ]
 }

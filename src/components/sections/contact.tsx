@@ -55,7 +55,7 @@ export function ContactSection() {
             <div className="space-y-8">
                 <InfoItem icon={Mail} title="Email Us" text="navaanithaminteriors@gmail.com" />
                 <InfoItem icon={Phone} title="Call Us" text="+91 9995194241" />
-                <InfoItem icon={MapPin} title="Visit Us" text="123 Design Lane, Creative City" />
+                <InfoItem icon={MapPin} title="Visit Us" text="Manjoor, Kottayam, Kerala." />
             </div>
 
             <Card className="bg-background/30 backdrop-blur-lg border border-primary/20 shadow-2xl rounded-2xl p-8">
